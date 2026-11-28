@@ -73,8 +73,3 @@ BCA year (1, 2 or 3): 2
 Added! Student ID = 21001
 ```
 
-## Future Improvements
-
-- Store data permanently using a file or MySQL (JDBC)
-- GUI using Java Swing
-- Login for admin and students
