@@ -1,6 +1,6 @@
 # Student Database Application in Java
 
-A console-based Java mini project made for my **BCA assignment** to manage student records, course enrollment and tuition fees.
+A console-based Java mini project made to manage student records, course enrollment and tuition fees.
 
 **Author:** Harshita Sodha
 
