@@ -49,10 +49,6 @@ javac Student.java StudentDatabaseApp.java
 java StudentDatabaseApp
 ```
 
-**Using IntelliJ IDEA / Eclipse / VS Code**
-1. Clone or download this repository
-2. Open the folder as a project
-3. Open `StudentDatabaseApp.java` and click **Run**
 
 ## Sample Output
 
